@@ -1,2 +1,3 @@
-# mini-content-cms-cxk3
-Automated issue comment bot repository
+# Mini Content Cms Cxk3
+
+Automated issue comment bot repository.
